@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREA | Catálogo de Relojes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- BANNER DE PROMOCIONES ROTATIVO -->
+    <div id="promo-banner" class="promo-banner">
+        🔥 ENVÍOS GRATIS A TODO EL PAÍS POR COMPRAS SUPERIORES A $200.000 COP 🔥
+    </div>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header>
+        <div style="display:flex; align-items:baseline; gap:15px; flex-grow:1;">
+            <a href="index.html" class="logo" style="text-decoration:none;">AUREA</a>
+            <span class="slogan-header" style="color:var(--color-dorado); font-style:italic; font-size:14px;">El lujo en cada detalle</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="coleccion.html">Colección</a></li>
+                <li><a href="#" class="btn-carrito" id="abrir-carrito">🛒 (<span id="carrito-contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ENCABEZADO DE CATEGORÍA -->
+    <div class="header-categoria" style="padding-top: 120px; text-align: center; margin-bottom: 20px;">
+        <h1 class="titulo-seccion" style="margin-bottom: 10px;">Relojes de Lujo</h1>
+        <p style="color: #aaa;">Explora nuestra selección de alta relojería con filtros preparados para Base de Datos.</p>
+    </div>
+
+    <!-- CONTENEDOR PRINCIPAL: FILTROS + CATÁLOGO -->
+    <div class="layout-catalogo">
+        
+        <!-- SIDEBAR DE FILTROS (Simulando la base de datos) -->
+        <aside class="filtros-sidebar">
+            <h3>Filtros de Búsqueda</h3>
+            
+            <div class="grupo-filtro">
+                <h4>Marca</h4>
+                <label><input type="checkbox" checked> Rolex (2)</label>
+                <label><input type="checkbox"> Patek Philippe (1)</label>
+                <label><input type="checkbox" checked> Cartier (1)</label>
+                <label><input type="checkbox"> Omega (0)</label>
+            </div>
+
+            <div class="grupo-filtro">
+                <h4>Tipo de Movimiento</h4>
+                <label><input type="checkbox" checked> Automático perpetuo</label>
+                <label><input type="checkbox"> Mecánico Manual</label>
+                <label><input type="checkbox"> Cuarzo suizo</label>
+            </div>
+
+            <div class="grupo-filtro">
+                <h4>Precio (COP)</h4>
+                <label><input type="radio" name="precio"> Menos de $10.000.000</label>
+                <label><input type="radio" name="precio"> $10M - $30M</label>
+                <label><input type="radio" name="precio" checked> Más de $30.000.000</label>
+            </div>
+
+            <div class="grupo-filtro">
+                <h4>Disponibilidad</h4>
+                <label><input type="checkbox" checked> En tienda física</label>
+                <label><input type="checkbox"> Importación (Bajo pedido)</label>
+            </div>
+
+            <button class="btn-principal" onclick="alert('En un proyecto real con NodeJS/Python, al hacer clic aquí enviaríamos estos datos a la Base de Datos (SQL) y la página se actualizaría solo mostrando los relojes que cumplan las condiciones.')" style="width: 100%; padding: 10px; font-size: 11px;">Aplicar Filtros Simulado</button>
+        </aside>
+
+        <!-- GRID DE PRODUCTOS -->
+        <main class="main-catalogo">
+            <div class="grid-productos">
+                <!-- Producto Simulado 1 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=400&q=80" alt="Rolex Submariner">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">ROLEX</p>
+                        <h4>Submariner Date</h4>
+                        <p class="precio">$45.500.000 COP</p>
+                        <button class="btn-comprar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto Simulado 2 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=400&q=80" alt="Cartier Santos">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">CARTIER</p>
+                        <h4>Santos de Cartier</h4>
+                        <p class="precio">$32.800.000 COP</p>
+                        <button class="btn-comprar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto Simulado 3 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=400&q=80" alt="Rolex Daytona">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">ROLEX</p>
+                        <h4>Cosmograph Daytona</h4>
+                        <p class="precio">$89.900.000 COP</p>
+                        <button class="btn-comprar">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto Simulado 4 -->
+            <div class="tarjeta-producto">
+                <img src="https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=400&q=80" alt="Patek Philippe">
+                <div class="info-producto">
+                    <p style="color: #666; font-size: 12px; margin-bottom: 5px;">PATEK PHILIPPE</p>
+                    <h4>Nautilus Ref. 5711</h4>
+                    <p class="precio">$350.000.000 COP</p>
+                    <p style="color: #d4af37; font-size: 12px; margin-bottom: 10px;">Bajo Pedido Especial</p>
+                    <button class="btn-comprar" data-nombre="Nautilus Ref. 5711" data-precio="350000000" style="background:#333; color:#fff;">Reservar Pieza</button>
+                </div>
+            </div>
+
+            <!-- Producto Simulado 5 -->
+            <div class="tarjeta-producto">
+                <img src="https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?auto=format&fit=crop&w=400&q=80" alt="Audemars Piguet">
+                <div class="info-producto">
+                    <p style="color: #666; font-size: 12px; margin-bottom: 5px;">AUDEMARS PIGUET</p>
+                    <h4>Royal Oak Offshore</h4>
+                    <p class="precio">$145.000.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Royal Oak Offshore" data-precio="145000000">Agregar al carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto Simulado 6 -->
+            <div class="tarjeta-producto">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=400&q=80" alt="Omega Speedmaster">
+                <div class="info-producto">
+                    <p style="color: #666; font-size: 12px; margin-bottom: 5px;">OMEGA</p>
+                    <h4>Speedmaster Moonwatch</h4>
+                    <p class="precio">$28.900.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Speedmaster Moonwatch" data-precio="28900000">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+        </main>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer>
+        <div class="redes-sociales" style="margin-bottom: 20px; font-size: 14px; display:flex; justify-content:center; gap:30px; letter-spacing:1px; text-transform:uppercase;">
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Facebook</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Instagram</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Twitter</a>
+        </div>
+        <p>&copy; 2026 AUREA Joyería. Todos los derechos reservados.</p>
+        <!-- Botón secreto para el administrador -->
+        <button id="btn-admin" class="btn-secreto">Administrar Página (Clave: 1234)</button>
+    </footer>
+
+    <!-- SIDEBAR DEL CARRITO CON ESTADO GLOBAL -->
+    <div id="sidebar-carrito" class="carrito-lateral">
+        <div class="carrito-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #333; padding-bottom:15px; margin-bottom:15px;">
+            <h3 style="color:var(--color-dorado);">Tu Carrito</h3>
+            <button id="btn-cerrar-carrito" style="background:none; border:none; color:#fff; font-size:24px; cursor:pointer;">&times;</button>
+        </div>
+        
+        <div id="carrito-lista-items" style="flex-grow:1; overflow-y:auto; margin-bottom: 20px;"></div>
+
+        <div class="carrito-footer" style="border-top:1px solid #333; padding-top:15px; text-align:right;">
+            <h3 style="margin-bottom:15px;">Total: <span id="carrito-total-precio" style="color:var(--color-dorado);">$0</span></h3>
+            <button id="btn-pagar-whatsapp" class="btn-principal" style="width:100%; background:var(--color-dorado); color:var(--color-fondo);">Pagar vía WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

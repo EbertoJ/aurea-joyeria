@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREA | Colección</title>
+    <!-- Importamos fuentes elegantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- BANNER DE PROMOCIONES ROTATIVO -->
+    <div id="promo-banner" class="promo-banner">
+        🔥 ENVÍOS GRATIS A TODO EL PAÍS POR COMPRAS SUPERIORES A $200.000 COP 🔥
+    </div>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header>
+        <div style="display:flex; align-items:baseline; gap:15px; flex-grow:1;">
+            <a href="index.html" class="logo" style="text-decoration:none;">AUREA</a>
+            <span class="slogan-header" style="color:var(--color-dorado); font-style:italic; font-size:14px;">El lujo en cada detalle</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="coleccion.html#categorias">Categorías</a></li>
+                <li><a href="coleccion.html#destacados">Colección</a></li>
+                <li><a href="#" class="btn-carrito" id="abrir-carrito">🛒 (<span id="carrito-contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN DE CATEGORÍAS -->
+    <section id="categorias" class="categorias">
+        <h2 class="titulo-seccion">Nuestras Categorías</h2>
+        <div class="grid-categorias">
+            <!-- Categoría 1: Relojes (AHORA ES UN ENLACE) -->
+            <a href="relojes.html" style="text-decoration: none;">
+                <div class="tarjeta-categoria">
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Relojes de Lujo">
+                    <div class="capa-oscura">
+                        <h3>Relojes</h3>
+                    </div>
+                </div>
+            </a>
+            <!-- Categoría 2: Cadenas -->
+            <a href="cadenas.html" style="text-decoration: none;">
+                <div class="tarjeta-categoria">
+                    <img src="https://images.unsplash.com/photo-1599643478524-fb66f70d00f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cadenas de Oro">
+                    <div class="capa-oscura">
+                        <h3>Cadenas</h3>
+                    </div>
+                </div>
+            </a>
+            <!-- Categoría 3: Collares -->
+            <a href="collares.html" style="text-decoration: none;">
+                <div class="tarjeta-categoria">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Collares con Diamantes">
+                    <div class="capa-oscura">
+                        <h3>Collares</h3>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE PRODUCTOS DESTACADOS -->
+    <section id="destacados" class="productos">
+        <h2 class="titulo-seccion">Piezas Destacadas</h2>
+        <div class="grid-productos">
+            <!-- Producto 1 -->
+            <div class="tarjeta-producto">
+                <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Reloj Chrono">
+                <div class="info-producto">
+                    <h4>Reloj Chrono Gold</h4>
+                    <p class="precio">$2.450.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Reloj Chrono Gold" data-precio="2450000">Agregar al carrito</button>
+                </div>
+            </div>
+            <!-- Producto 2 -->
+            <div class="tarjeta-producto">
+                <img src="https://images.unsplash.com/photo-1599643478524-fb66f70d00f0?w=400&q=80" alt="Cadena Imperial">
+                <div class="info-producto">
+                    <h4>Cadena Eslabón Imperial</h4>
+                    <p class="precio">$1.120.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Cadena Eslabón Imperial" data-precio="1120000">Agregar al carrito</button>
+                </div>
+            </div>
+            <!-- Producto 3 -->
+            <div class="tarjeta-producto">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Collar Zafiro">
+                <div class="info-producto">
+                    <h4>Gargantilla de Zafiro</h4>
+                    <p class="precio">$3.890.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Gargantilla de Zafiro" data-precio="3890000">Agregar al carrito</button>
+                </div>
+            </div>
+            <!-- Producto 4 -->
+            <div class="tarjeta-producto">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Anillo Diamante">
+                <div class="info-producto">
+                    <h4>Anillo Promesa Eterna</h4>
+                    <p class="precio">$5.500.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Anillo Promesa Eterna" data-precio="5500000">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer>
+        <div class="redes-sociales" style="margin-bottom: 20px; font-size: 14px; display:flex; justify-content:center; gap:30px; letter-spacing:1px; text-transform:uppercase;">
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Facebook</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Instagram</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Twitter</a>
+        </div>
+        <p>&copy; 2026 AUREA Joyería. Todos los derechos reservados.</p>
+        <!-- Botón secreto para el administrador -->
+        <button id="btn-admin" class="btn-secreto">Administrar Página (Clave: 1234)</button>
+    </footer>
+
+    <!-- SIDEBAR DEL CARRITO CON ESTADO GLOBAL -->
+    <div id="sidebar-carrito" class="carrito-lateral">
+        <div class="carrito-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #333; padding-bottom:15px; margin-bottom:15px;">
+            <h3 style="color:var(--color-dorado);">Tu Carrito</h3>
+            <button id="btn-cerrar-carrito" style="background:none; border:none; color:#fff; font-size:24px; cursor:pointer;">&times;</button>
+        </div>
+        
+        <div id="carrito-lista-items" style="flex-grow:1; overflow-y:auto; margin-bottom: 20px;"></div>
+
+        <div class="carrito-footer" style="border-top:1px solid #333; padding-top:15px; text-align:right;">
+            <h3 style="margin-bottom:15px;">Total: <span id="carrito-total-precio" style="color:var(--color-dorado);">$0</span></h3>
+            <button id="btn-pagar-whatsapp" class="btn-principal" style="width:100%; background:var(--color-dorado); color:var(--color-fondo);">Pagar vía WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

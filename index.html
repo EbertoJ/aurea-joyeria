@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREA | Inicio y Nosotros</title>
+    <!-- Importamos fuentes elegantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- BANNER DE PROMOCIONES ROTATIVO (Como Invicta) -->
+    <div id="promo-banner" class="promo-banner">
+        🔥 ENVÍOS GRATIS A TODO EL PAÍS POR COMPRAS SUPERIORES A $200.000 COP 🔥
+    </div>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header>
+        <div style="display:flex; align-items:baseline; gap:15px; flex-grow:1;">
+            <a href="index.html" class="logo" style="text-decoration:none;">AUREA</a>
+            <span class="slogan-header" style="color:var(--color-dorado); font-style:italic; font-size:14px;">El lujo en cada detalle</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="coleccion.html">Colección</a></li>
+                <li><a href="#ofertas">Ofertas</a></li>
+                <li><a href="#" id="btn-abrir-login">🔑 Mi Cuenta</a></li>
+                <li><a href="#" class="btn-carrito" id="abrir-carrito">🛒 (<span id="carrito-contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL (CARRUSEL HERO) -->
+    <section id="inicio" class="hero-carrusel">
+        <div class="slide activa" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1920&q=80')">
+            <div class="hero-content">
+                <h1>Nueva Colección: Éter</h1>
+                <p>Descubre la fusión perfecta entre la relojería suiza y el diseño moderno.</p>
+                <a href="coleccion.html" class="btn-principal" style="margin-top: 20px;">Ver Colección</a>
+            </div>
+        </div>
+        <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=1920&q=80')">
+            <div class="hero-content">
+                <h1>Anillos de Compromiso</h1>
+                <p>Simboliza tu amor eterno con diamantes puros y metales nobles.</p>
+                <a href="coleccion.html" class="btn-principal" style="margin-top: 20px;">Explorar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE OFERTAS ESPECIALES -->
+    <section id="ofertas" class="ofertas-seccion" style="padding: 100px 5%;">
+        <h2 class="titulo-seccion">Ofertas Flash (Tiempo Limitado)</h2>
+        <div class="grid-productos">
+            <div class="tarjeta-producto" style="border-color: #d4af37; position: relative;">
+                <!-- Etiqueta de descuento -->
+                <div class="etiqueta-descuento">-30%</div>
+                <img src="https://images.unsplash.com/photo-1587836437943-48b5fd3051ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Reloj Elegante">
+                <div class="info-producto">
+                    <h4>Reloj Midnight Black</h4>
+                    <p class="precio"><del style="color:#666; font-size:14px;">$2.500.000 COP</del><br>$1.750.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Reloj Midnight Black" data-precio="1750000">Agregar al carrito</button>
+                </div>
+            </div>
+            
+            <div class="tarjeta-producto" style="border-color: #d4af37; position: relative;">
+                <div class="etiqueta-descuento">-15%</div>
+                <img src="https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Collar Oro Blanco">
+                <div class="info-producto">
+                    <h4>Collar Oro Blanco y Diamante</h4>
+                    <p class="precio"><del style="color:#666; font-size:14px;">$5.000.000 COP</del><br>$4.250.000 COP</p>
+                    <button class="btn-comprar" data-nombre="Collar Oro Blanco y Diamante" data-precio="4250000">Agregar al carrito</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN NOSOTROS (LAYOUT 2 COLUMNAS) -->
+    <section id="nosotros" style="padding: 100px 5%; max-width: 1200px; margin: 0 auto;">
+        
+        <div class="layout-multimedia">
+            <!-- Columna Izquierda: Texto Editable -->
+            <div class="columna-texto">
+                <h2 class="titulo-seccion" style="text-align: left; margin-bottom: 30px;">Quiénes Somos</h2>
+                <div class="texto-editable-container">
+                    <p id="texto-historia" class="texto-contenido" style="text-align: justify; padding: 0;">AUREA nació de la pasión por la artesanía perfecta. Desde nuestros inicios, hemos buscado las gemas más puras y los metales más finos para crear piezas que trasciendan generaciones. Somos más que una joyería; somos creadores de legados.</p>
+                </div>
+
+                <h2 class="titulo-seccion" style="text-align: left; margin-bottom: 30px; margin-top: 40px;">Nuestro Propósito</h2>
+                <div class="texto-editable-container">
+                    <p id="texto-proposito" class="texto-contenido" style="text-align: justify; padding: 0;">Nuestro propósito es brindar momentos inolvidables encapsulados en piezas de alta joyería. Creemos que cada joya debe contar una historia, tu historia. Trabajamos con sustentabilidad y ética para asegurar que cada detalle refleje la pureza de tus sentimientos.</p>
+                </div>
+                
+                <div style="margin-top: 20px;">
+                    <button id="btn-guardar" class="btn-principal" style="display: none;">Guardar Cambios</button>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Imagen Representativa -->
+            <div class="columna-imagen">
+                <img src="https://images.unsplash.com/photo-1599643478524-fb66f70d00f0?w=600&q=80" alt="Artesanía Joyera">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer>
+        <div class="redes-sociales" style="margin-bottom: 20px; font-size: 14px; display:flex; justify-content:center; gap:30px; letter-spacing:1px; text-transform:uppercase;">
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Facebook</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Instagram</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Twitter</a>
+        </div>
+        <p>&copy; 2026 AUREA Joyería. Todos los derechos reservados.</p>
+        <!-- Botón secreto para el administrador -->
+        <button id="btn-admin" class="btn-secreto">Administrar Página (Clave: 1234)</button>
+    </footer>
+
+    <!-- MODAL DE INICIO DE SESIÓN -->
+    <div id="modal-login" class="modal-contenedor" style="display: none;">
+        <div class="modal-contenido">
+            <span id="cerrar-modal" class="cerrar-btn">&times;</span>
+            <h2 style="color: var(--color-dorado); margin-bottom: 20px;">Iniciar Sesión</h2>
+            <input type="email" placeholder="Tu correo electrónico" class="input-login">
+            <input type="password" placeholder="Tu contraseña" class="input-login">
+            <button class="btn-principal" style="width: 100%; border: none; background: var(--color-dorado); color: var(--color-fondo);">Entrar</button>
+            <p style="margin-top: 15px; font-size: 12px; color: #888;">¿Aún no tienes cuenta? Regístrate aquí.</p>
+        </div>
+    </div>
+
+    <!-- SIDEBAR DEL CARRITO CON ESTADO GLOBAL -->
+    <div id="sidebar-carrito" class="carrito-lateral">
+        <div class="carrito-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #333; padding-bottom:15px; margin-bottom:15px;">
+            <h3 style="color:var(--color-dorado);">Tu Carrito</h3>
+            <button id="btn-cerrar-carrito" style="background:none; border:none; color:#fff; font-size:24px; cursor:pointer;">&times;</button>
+        </div>
+        
+        <!-- Aquí inyecta JavaScript los items -->
+        <div id="carrito-lista-items" style="flex-grow:1; overflow-y:auto; margin-bottom: 20px;">
+            <!-- Contenido dinámico -->
+        </div>
+
+        <div class="carrito-footer" style="border-top:1px solid #333; padding-top:15px; text-align:right;">
+            <h3 style="margin-bottom:15px;">Total: <span id="carrito-total-precio" style="color:var(--color-dorado);">$0</span></h3>
+            <button id="btn-pagar-whatsapp" class="btn-principal" style="width:100%; background:var(--color-dorado); color:var(--color-fondo);">Pagar vía WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

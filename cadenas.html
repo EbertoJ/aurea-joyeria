@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUREA | Catálogo de Cadenas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- BANNER DE PROMOCIONES ROTATIVO -->
+    <div id="promo-banner" class="promo-banner">
+        🔥 ENVÍOS GRATIS A TODO EL PAÍS POR COMPRAS SUPERIORES A $200.000 COP 🔥
+    </div>
+
+    <header>
+        <div style="display:flex; align-items:baseline; gap:15px; flex-grow:1;">
+            <a href="index.html" class="logo" style="text-decoration:none;">AUREA</a>
+            <span class="slogan-header" style="color:var(--color-dorado); font-style:italic; font-size:14px;">El lujo en cada detalle</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="coleccion.html">Colección</a></li>
+                <li><a href="#" class="btn-carrito" id="abrir-carrito">🛒 (<span id="carrito-contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="header-categoria" style="padding-top: 120px; text-align: center; margin-bottom: 20px;">
+        <h1 class="titulo-seccion" style="margin-bottom: 10px;">Cadenas de Alta Gama</h1>
+        <p style="color: #aaa;">Explora nuestra selección de eslabones perfectos en oro y platino.</p>
+    </div>
+
+    <div class="layout-catalogo">
+        <aside class="filtros-sidebar">
+            <h3>Filtros de Búsqueda</h3>
+            <div class="grupo-filtro">
+                <h4>Material</h4>
+                <label><input type="checkbox" checked> Oro 18K</label>
+                <label><input type="checkbox"> Oro Blanco</label>
+                <label><input type="checkbox" checked> Platino</label>
+            </div>
+            <button class="btn-principal" onclick="alert('En un entorno real, estos parámetros harían query al SQL de Cadenas')" style="width: 100%; padding: 10px; font-size: 11px;">Aplicar Filtros Simulado</button>
+        </aside>
+
+        <main class="main-catalogo">
+            <div class="grid-productos">
+                <!-- Producto 1 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1599643478524-fb66f70d00f0?w=400&q=80" alt="Cadena Imperial">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">AUREA SIGNATURE</p>
+                        <h4>Cadena Eslabón Imperial</h4>
+                        <p class="precio">$12.500.000 COP</p>
+                        <button class="btn-comprar" data-nombre="Cadena Eslabón Imperial" data-precio="12500000">Agregar al carrito</button>
+                    </div>
+                </div>
+                
+                <!-- Producto 2 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Cadena Fina">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">ORO BLANCO</p>
+                        <h4>Cadena Fina Diamantada</h4>
+                        <p class="precio">$4.800.000 COP</p>
+                        <button class="btn-comprar" data-nombre="Cadena Fina Diamantada" data-precio="4800000">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?w=400&q=80" alt="Cadena Cubana">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">ORO 18K</p>
+                        <h4>Cadena Tejido Cubano</h4>
+                        <p class="precio">$15.200.000 COP</p>
+                        <button class="btn-comprar" data-nombre="Cadena Tejido Cubano" data-precio="15200000">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Cadena Cartier">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">AUREA EXCLUSIVE</p>
+                        <h4>Esclava Eslabón Cartier</h4>
+                        <p class="precio">$8.900.000 COP</p>
+                        <button class="btn-comprar" data-nombre="Esclava Eslabón Cartier" data-precio="8900000">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=400&q=80" alt="Cadena Platino">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">PLATINO PURO</p>
+                        <h4>Cadena Minimalista Platino</h4>
+                        <p class="precio">$18.500.000 COP</p>
+                        <button class="btn-comprar" data-nombre="Cadena Minimalista Platino" data-precio="18500000">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=400&q=80" alt="Cadena Milano">
+                    <div class="info-producto">
+                        <p style="color: #666; font-size: 12px; margin-bottom: 5px;">COLECCIÓN ITALIA</p>
+                        <h4>Cadena Tejido Milano</h4>
+                        <p class="precio">$6.200.000 COP</p>
+                        <button class="btn-comprar" data-nombre="Cadena Tejido Milano" data-precio="6200000">Agregar al carrito</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="redes-sociales" style="margin-bottom: 20px; font-size: 14px; display:flex; justify-content:center; gap:30px; letter-spacing:1px; text-transform:uppercase;">
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Facebook</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Instagram</a>
+            <a href="#" style="color:var(--color-dorado); text-decoration:none;">Twitter</a>
+        </div>
+        <p>&copy; 2026 AUREA Joyería. Todos los derechos reservados.</p>
+        <button id="btn-admin" class="btn-secreto">Administrar Página (Clave: 1234)</button>
+    </footer>
+
+    <!-- SIDEBAR -->
+    <div id="sidebar-carrito" class="carrito-lateral">
+        <div class="carrito-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #333; padding-bottom:15px; margin-bottom:15px;">
+            <h3 style="color:var(--color-dorado);">Tu Carrito</h3>
+            <button id="btn-cerrar-carrito" style="background:none; border:none; color:#fff; font-size:24px; cursor:pointer;">&times;</button>
+        </div>
+        <div id="carrito-lista-items" style="flex-grow:1; overflow-y:auto; margin-bottom: 20px;"></div>
+        <div class="carrito-footer" style="border-top:1px solid #333; padding-top:15px; text-align:right;">
+            <h3 style="margin-bottom:15px;">Total: <span id="carrito-total-precio" style="color:var(--color-dorado);">$0</span></h3>
+            <button id="btn-pagar-whatsapp" class="btn-principal" style="width:100%; background:var(--color-dorado); color:var(--color-fondo);">Pagar vía WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
